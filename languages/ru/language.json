@@ -1,0 +1,13 @@
+{
+ "code": "ru",
+ "name": "Русский",
+ "english_name": "Russian",
+ "codepage": "cp1251",
+ "restart_note": "Перезапустите игру, чтобы применить новый язык.",
+ "version": "1.0",
+ "official": {
+  "folder": "Heroes4_Russification",
+  "maps": "Maps/RUS",
+  "from": "Buka's Russian localization, as put over the English GOG game (Data/new.h4r, Maps/RUS)"
+ }
+}
